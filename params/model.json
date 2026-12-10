@@ -1,0 +1,106 @@
+{
+ "_note": "Example parameters for running the demo and the tests of the method. The yield response, nitrogen credit and limits are illustrative values, not fitted to any data set. Fit them to your own records before using the agent for a real field. Crop coefficients, stage shares and depletion fractions follow FAO-56. Nitrogen per bushel follows the older form of the Kansas State MF2586 rule. Prices are placeholders.",
+ "version": "example_v1",
+ "soil": {
+  "taw_mm": 300.0,
+  "kc_fallow": 0.45,
+  "curve_number": 80,
+  "start_fraction": 0.5
+ },
+ "crops": {
+  "sorghum": {
+   "season_days": 125,
+   "stage_fractions": [
+    0.16,
+    0.28,
+    0.32,
+    0.24
+   ],
+   "kc": [
+    0.3,
+    1.05,
+    0.55
+   ],
+   "depletion_p": 0.55,
+   "n_per_bu": 1.6,
+   "default_plant": "06-05",
+   "n_bounds": [
+    0.0,
+    130.0
+   ],
+   "n_credit": 40.0,
+   "n_typical": 70.0,
+   "residual_sd": 30.0,
+   "yield_cap": 150.0,
+   "yield_intercept": -15.0,
+   "yield_slope_per_mm": 0.18,
+   "forecast_pass": false
+  },
+  "wheat": {
+   "season_days": 265,
+   "stage_fractions": [
+    0.15,
+    0.45,
+    0.25,
+    0.15
+   ],
+   "kc": [
+    0.4,
+    1.15,
+    0.3
+   ],
+   "depletion_p": 0.55,
+   "n_per_bu": 2.4,
+   "default_plant": "10-01",
+   "n_bounds": [
+    0.0,
+    130.0
+   ],
+   "n_credit": 35.0,
+   "n_typical": 65.0,
+   "residual_sd": 20.0,
+   "yield_cap": 90.0,
+   "yield_intercept": 10.0,
+   "yield_slope_per_mm": 0.07,
+   "forecast_pass": false
+  }
+ },
+ "economics": {
+  "_note": "Placeholder prices. Set them for the season before use.",
+  "grain_price_per_bu": {
+   "sorghum": 4.2,
+   "wheat": 5.5
+  },
+  "n_price_per_lb": 0.55,
+  "second_pass_cost_per_ac": 8.0,
+  "surplus_n_penalty_per_lb": 0.15
+ },
+ "limits": {
+  "check_day": {
+   "sorghum": 40,
+   "wheat": 150
+  },
+  "holdback_share": [
+   0.0,
+   0.5
+  ],
+  "max_revisions": 3
+ },
+ "scenario_years": [
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "name": "Demo: Colby KS winter wheat",
+ "lat": 39.39,
+ "lon": -101.05,
+ "crop": "wheat",
+ "planting_date": "2024-09-25",
+ "n_applied_lb_ac": 0,
+ "stage": "planting"
+}

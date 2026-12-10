@@ -1,0 +1,10 @@
+{
+ "name": "Demo: Goodwell OK sorghum",
+ "lat": 36.6,
+ "lon": -101.63,
+ "crop": "sorghum",
+ "planting_date": "2025-06-10",
+ "previous_harvest_date": "2024-06-25",
+ "n_applied_lb_ac": 0,
+ "stage": "planting"
+}

@@ -1,0 +1,9 @@
+{
+ "name": "Demo: Lubbock TX sorghum",
+ "lat": 33.58,
+ "lon": -101.85,
+ "crop": "sorghum",
+ "planting_date": "2025-05-25",
+ "n_applied_lb_ac": 20,
+ "stage": "planting"
+}

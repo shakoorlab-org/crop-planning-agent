@@ -1,0 +1,12 @@
+{
+ "name": "Demo: Garden City KS sorghum",
+ "lat": 37.97,
+ "lon": -100.87,
+ "crop": "sorghum",
+ "planting_date": "2025-06-05",
+ "previous_harvest_date": "2024-07-01",
+ "decision_date": "2025-07-15",
+ "n_applied_lb_ac": 40,
+ "n_held_lb_ac": 25,
+ "stage": "midseason"
+}

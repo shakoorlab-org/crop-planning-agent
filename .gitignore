@@ -1,0 +1,6 @@
+# local settings, secrets and run output
+config.json
+*token*
+state/
+__pycache__/
+*.pyc

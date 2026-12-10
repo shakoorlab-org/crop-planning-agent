@@ -1,0 +1,17 @@
+{
+ "file": "recent.i16",
+ "start_date": "2024-01-01",
+ "n_days": 731,
+ "scale": 0.1,
+ "variables": [
+  "rain",
+  "eto"
+ ],
+ "nlat": 41,
+ "nlon": 43,
+ "lat0": 41.48333333333334,
+ "dlat": -0.25,
+ "lon0": -104.51666663333334,
+ "dlon": 0.25,
+ "source": "gridMET daily precipitation and grass reference evapotranspiration (public)"
+}

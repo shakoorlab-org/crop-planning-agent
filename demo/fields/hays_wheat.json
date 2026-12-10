@@ -1,0 +1,10 @@
+{
+ "name": "Demo: Hays KS winter wheat",
+ "lat": 38.88,
+ "lon": -99.33,
+ "crop": "wheat",
+ "planting_date": "2024-10-01",
+ "previous_harvest_date": "2024-06-25",
+ "n_applied_lb_ac": 0,
+ "stage": "planting"
+}
